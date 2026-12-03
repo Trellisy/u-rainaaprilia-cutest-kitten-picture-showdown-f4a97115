@@ -26,3 +26,5 @@ if (wanted !== got) {
 if (statSync(target).size > 1048576) {
   throw new Error("entry.png is over the 1 MiB gate");
 }
+
+// u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115: second in-session edit; entry unchanged, output identical.
